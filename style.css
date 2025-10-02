@@ -1,0 +1,95 @@
+@font-face {
+    font-family: 'Montserrat';
+    src: url('./assets/Montserrat-VariableFont_wght.ttf') format('truetype');
+    font-weight: 100 900;
+    font-style: normal;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: hsl(30, 38%, 92%);
+}
+
+.product-preview-card {
+    max-width: 400px;
+    border-radius: 10px;
+    display: flex;
+    overflow: hidden;
+    background-color: white;
+}
+
+.product-preview-card img {
+    width: 50%;
+}
+
+.product-info-section {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 20px;
+}
+
+p {
+    font-size: 10px;
+    font-family: "Montserrat";
+}
+
+.product-info-section > p:first-of-type {
+    color: hsl(212, 21%, 14%);
+    font-weight: 200;
+    letter-spacing: 3px;
+}
+
+.product-info-section h2 {
+    font-weight: bolder;
+}
+
+.description {
+    line-height: 18px;
+}
+
+.price-section {
+    margin-top: 5px;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.price-section h3 {
+    font-size: 24px;
+    color: hsl(158, 36%, 37%)
+}
+
+.price-section p {
+    text-decoration: line-through;
+}
+
+.addToCardBtn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    margin-top: 10px;
+    height: 30px;
+    background-color: hsl(158, 36%, 37%);
+    color: white;
+    border: none;
+    font-family: "Montserrat";
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.addToCardBtn img {
+    margin-right: 5px;
+    height: 15px;
+    width: 15px;
+}
